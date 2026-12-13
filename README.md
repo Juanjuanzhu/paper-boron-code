@@ -14,3 +14,5 @@ Abstract: Soil available boron (AB) is an essential micronutrient for plant deve
 Keywords: soil available boron; VIS-NIR spectroscopy; sparse-attention Transformer; small-sample regression; preprocessing interaction; uncertainty calibration
 
 *Corresponding author (Email): Ruihai Dong (ruihai.dong@ucd.ie)
+
+The code and data used in this study are publicly available at GitHub: https://github.com/Juanjuanzhu/paper-boron-code.git, and are archived at Zenodo with DOI: 10.5281/zenodo.25153574.
